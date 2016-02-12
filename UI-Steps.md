@@ -2,7 +2,9 @@ UI Steps in the game:
 
 # Login
 
-1. User can enter username, password and a game name.
+The first page that shows up is a login form with username, password and a game name.
+
+1. The user enters the information.
   - If a user does not exist, a new user is created with these credentials.
 2. If the credentials are correct the user will join the game under following conditions:
   - a) Game does not exist, a new game is created
