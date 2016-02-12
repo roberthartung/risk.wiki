@@ -34,3 +34,24 @@ In this phase, the game will be prepared.
 3. The game will started.
 
 ## Started
+
+In each round, a user will go through a few steps.
+
+### Reinforcing
+
+The first step is to reinforce existing countries. At the beginning of this step, the user receives a troop of a specific size, but at least 3.
+
+1. If the user has more than 5 cards, the user has to exchange cards for troops. In all other cases, he CAN exchange cards for troops.
+2. The user places his troops until no more available troops are available.
+
+### Attack
+
+1. The user chooses a country to attack.
+2. Afterwards he chooses one of his countries to attack from.
+3. The attacker starts rolling the dices
+4. The defender starts rolling the dices
+5. If both the attacker and defender have rolled, the result is shown
+
+### ...
+
+At the end of the turn, a card is drawn, if the user conquered a country.
