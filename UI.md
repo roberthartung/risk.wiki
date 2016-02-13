@@ -39,7 +39,7 @@ In this phase, the game will be prepared.
 
 ## Started
 
-In each round, a user will go through a few steps.
+In each round, a user will go through a few steps. A bar at the bottom will show if it's the user's turn.
 
 ### Reinforcing
 
