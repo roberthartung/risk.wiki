@@ -2,14 +2,14 @@ The UI provides the following views and steps:
 
 # Login
 
-The first page that shows up is a login form with username, password and a game name.
+The first page that shows up is a login form with username, password and a game name. Following steps can be taken here:
 
 1. The user enters the information.
-  - If a user does not exist, a new user is created with these credentials.
+  - If a user does not exist, a new user is created with these credentials on-the-fly.
 2. If the credentials are correct the user will join the game under following conditions:
   - a) Game does not exist, a new game is created
-  - b) Game exists, but is not started -> Lobby
-  - c) Game exists and is started -> Game
+  - b) Game exists, but is not started -> Join Lobby
+  - c) Game exists and is started -> Join Game
 
 # Lobby
 
