@@ -1,4 +1,4 @@
-UI Steps in the game:
+The UI provides the following views and steps:
 
 # Login
 
